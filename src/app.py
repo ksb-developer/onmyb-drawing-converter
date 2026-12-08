@@ -19,7 +19,7 @@ from PySide6.QtWidgets import (
 import engines as E
 
 APP_NAME = "OnmyB 도면 변환기"
-APP_VER = "1.0"
+APP_VER = "1.1"
 
 MODES = {
     # 모드: (표시 이름, 입력 확장자, 출력 확장자)
@@ -359,6 +359,9 @@ class Main(QMainWindow):
         sb = QPushButton("엔진 설정")
         sb.clicked.connect(self.open_settings)
         bottom.addWidget(sb)
+        credit = QLabel("made by OnmyB")
+        credit.setStyleSheet("color:#8c959f; font-style:italic; margin-left:12px")
+        bottom.addWidget(credit)
         bottom.addStretch()
         self.bar = QProgressBar()
         self.bar.setFixedWidth(220)
