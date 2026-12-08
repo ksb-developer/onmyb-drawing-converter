@@ -1,0 +1,7 @@
+# 빌드 결과물 (exe는 GitHub Releases에 따로 올림)
+*.exe
+build_tmp/
+__pycache__/
+*.pyc
+# 개인 설정
+설정.json
